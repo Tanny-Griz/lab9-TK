@@ -21,7 +21,12 @@ public class Question_1_Create_Welcome_Message {
         // If the name is an empty string, return "No name entered"
 
         // TODO delete the following line and replace with your code
-        throw new RuntimeException("Remove this line and finish this method.");
+        if (name.isEmpty()) {
+            return "No name entered";
+        }
+
+        // Otherwise, create a welcome message using the name.
+        return "Welcome " + name + "!";
 
     }
 

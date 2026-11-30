@@ -25,6 +25,17 @@ public class Question_1_Create_Welcome_Message_Test {
     }
 
     // TODO create a new test to check that createWelcomeMessage
-    //  returns the string "No name entered" when it is called with an empty String
-    
+
+    @Test
+    public void testCreateWelcomeMessageWithEmptyName() {
+
+        // Arrange: use an empty name.
+        String emptyName = "";
+
+        // Action: call the method with the empty name.
+        String welcomeMessage = createWelcomeMessage(emptyName);
+
+        // Assert: check that the correct message is returned.
+        assertEquals("No name entered", welcomeMessage);
+    }
 }
